@@ -7,14 +7,13 @@
 body {
     background-color: #F1EFF5;
     font-family: Arial, sans-serif;
-    max-width: 970px;
+    max-width: 1200px;
     margin: 0 auto;
-    padding: 25px 77px;
+    padding: 20px 40px;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
+    gap: 12px;
 }
-
 
 .catalog-title,
 .catalog-subtitle,
@@ -23,13 +22,20 @@ body {
 }
 
 .catalog-title {
-    font-size: 10px;
     color: #6131CF;
+    font-family: "Roboto Mono", monospace;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 150%;
     text-transform: uppercase;
-    letter-spacing: 2px;
 }
 
-.catalog-subtitle {}
+.catalog-subtitle {
+    font-family: Inter, sans-serif;
+    font-weight: 700;
+    font-size: 54px;
+    line-height: 112%;
+}
 
 .catalog-subtitle span {
     color: #6131CF;
@@ -45,42 +51,50 @@ body {
     border: 1px solid #C8C2D1;
     border-radius: 8px;
     padding: 8px 16px;
-    font-size: 14.4px;
     background-color: transparent;
     cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
 }
 
 .filter-item:first-child {
     background-color: #C2FF24;
 }
 
+/* Картка */
+
 .course-card {
-    border: 1px solid#DCD8E2;
-    border-radius: 20px;
-    padding: 32px;
-    min-height: 212px;
+    width: 100%;
+    min-height: 246px;
+    padding: 24px;
+    background-color: #FFFFFF;
+    border: 1px solid #DCD8E2;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
 }
 
+/* Верх картки */
 
 .course-category {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 15px;
+    margin-bottom: 18px;
 }
 
 .course-icon {
-    width: 34px;
-    height: 34px;
+    width: 40px;
+    height: 40px;
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 9px;
+    border-radius: 10px;
     font-size: 16px;
 }
 
 .course-type {
-    font-size: 12px;
+    font-size: 11px;
     color: #5D5867;
 }
 
@@ -131,19 +145,25 @@ body {
     color: #6131CF;
 }
 
+/* Текст */
 
 .course-title {
-    font-size: 24px;
-    margin-bottom: 7px;
+    font-family: Inter, sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    line-height: 120%;
+    margin-bottom: 8px;
 }
 
 .course-description {
-    font-size: 11px;
-    line-height: 1.5;
     color: #5D5867;
-    margin-bottom: 10px;
+    font-family: Inter, sans-serif;
+    font-size: 13px;
+    line-height: 155%;
+    margin-bottom: 12px;
 }
 
+/* Теги */
 
 .course-tags {
     display: flex;
@@ -153,23 +173,24 @@ body {
 
 .course-tag {
     background-color: #F2F0F5;
-    padding: 7px 2.4px;
-    border-radius: 12.3px;
-    font-size: 9px;
+    font-size: 10px;
+    padding: 3px 7px;
+    border-radius: 6px;
 }
+
+/* Нижня частина */
 
 .course-footer {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    border-top: 1px solid #eee;
-    margin-top: 14px;
+    justify-content: space-between;
+    margin-top: auto;
     padding-top: 8px;
 }
 
 .course-duration {
-    font-size: 14.4px;
-    font-weight: 600px;
+    font-size: 13px;
+    font-weight: 600;
     color: #5D5867;
 }
 
@@ -179,7 +200,10 @@ body {
 
 .course-link {
     color: #6131CF;
-    font-size: 14.4px;
-    font-weight: 600px;
-    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+hr {
+    border-top: 1px solid #DCD8E2;
 }
